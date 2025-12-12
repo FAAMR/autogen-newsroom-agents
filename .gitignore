@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.pyc
+run_log.txt
+capstone_newsroom_autogen.py
